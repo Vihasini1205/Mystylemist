@@ -1,0 +1,1 @@
+StyleMist is a modern and responsive fashion showcase website designed to highlight style, elegance, and confidence. The website focuses on presenting fashion content in a visually appealing way, featuring model profiles, inspirational sections, and a clean user interface.
